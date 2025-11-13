@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "779423228997",
+    "project_id": "memo-firebase-bd760",
+    "storage_bucket": "memo-firebase-bd760.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:779423228997:android:322028478cb938d733af2c",
+        "android_client_info": {
+          "package_name": "com.UnityTechnologies.com.unity.template.urpblank"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCM0FmnYzMNeI6JqXk3VL5-aDJ4b2PBIf8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

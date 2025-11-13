@@ -1,0 +1,39 @@
+# Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+.sysinfo
+
+# IDEs
+.vs/
+*.csproj
+*.sln
+*.user
+*.unityproj
+*.pidb
+*.suo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Crash/Reports
+*.stacktrace
+
+# Unity Cache/Artifacts
+*.ilk
+*.pdb
+
+# Mantener estos en el repo
+!Assets/
+!Assets/**.meta
+!ProjectSettings/
+!ProjectSettings/**.asset
+!Packages/
+!Packages/manifest.json
+!Packages/packages-lock.json
